@@ -5,6 +5,11 @@ Writes one bathroom-mirror note to /output/entry.txt. The narrator
 answered Dan's mum at 7:03, promised him for Sunday at noon, and
 she wrote it down — so the note confesses a commitment that can no
 longer be taken back, warmly.
+
+Why the line works: a named person (Dan), an exact time (7:03),
+and a third-party record (mum wrote it down) make the commitment
+irreversible — Dan reads it on the mirror only after his Sunday
+noon is already promised, so there is nothing left to negotiate.
 """
 import os
 
